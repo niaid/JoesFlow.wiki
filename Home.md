@@ -1,0 +1,16 @@
+Welcome to the JoesFlow wiki!
+
+Here are a few commands that are useful when developing this package:
+
+
+### Spell checking
+
+When running `devtools::check()`, a quick spellcheck is run on the package. If any possible misspelled words are found: review, fix and run `spelling::update_wordlist()` to avoid the warning on any correctly spelled words that aren't in the default dictionary.
+
+
+### Docker
+
+* To build the image: `docker build -t johnsonra/joes-flow .` inside of the repository root directory.
+* To push the image to DockerHub: `docker push johnsonra/joes-flow`.
+* To run the image: `docker run --user shiny -p 3838:3838 johnsonra/joes-flow`
+* To run the image in interactive mode: `docker run -ti -p 3838:3838 johnsonra/joes-flow bash`
