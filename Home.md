@@ -14,3 +14,5 @@ When running `devtools::check()`, a quick spellcheck is run on the package. If a
 * To push the image to DockerHub: `docker push johnsonra/joes-flow`.
 * To run the image: `docker run --user shiny -p 3838:3838 johnsonra/joes-flow`
 * To run the image in interactive mode: `docker run -ti -p 3838:3838 johnsonra/joes-flow bash`
+
+The Shiny app is located at `/srv/shiny-server/JoesFlow`, and log files are at `/var/log/shiny-server`. (log files seem to disappear fairly quickly after being generated, so copying them into another directory might be helpful)
