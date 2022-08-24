@@ -10,12 +10,15 @@ When running `devtools::check()`, a quick spellcheck is run on the package. If a
 
 ### Docker
 
-* To build the image: `docker build -t johnsonra/joes-flow .` inside of the repository root directory.
+* To build the image: `docker build -t idssniaid/joes-flow:0.1.1 .` inside of the repository root directory.
   * Use the `--no-cache` flag to do a fresh install from the top of the Dockerfile.
-  * Example container name including a version tag: `johnsonra/joes-flow:0.1.0-4`
-* To push the image to DockerHub: `docker push johnsonra/joes-flow`.
-* To run the image: `docker run --user shiny -p 3838:3838 johnsonra/joes-flow`
-* To run the image in interactive mode: `docker run -ti -p 3838:3838 johnsonra/joes-flow bash`
+  * Version tag follows ':'.
+* To push the image to DockerHub: `docker push idssniaid/joes-flow:0.1.1`.
+* To run the image: `docker run --user shiny -p 3838:3838 idssniaid/joes-flow`
+* To run the image in interactive mode: `docker run -ti -p 3838:3838 idssniaid/joes-flow bash`
+
+* Production images are located at [idssniaid/joes-flow](https://hub.docker.com/repository/docker/idssniaid/joes-flow)
+* Development images are located at [johnsonra/joes-flow](https://hub.docker.com/repository/docker/johnsonra/joes-flow)
 
 The Shiny app is located at `/srv/shiny-server/JoesFlow`, and log files are at `/var/log/shiny-server`. (log files seem to disappear fairly quickly after being generated, so copying them into another directory might be helpful)
 
