@@ -10,7 +10,7 @@ When running `devtools::check()`, a quick spellcheck is run on the package. If a
 
 ### Docker
 
-* To build the image: `docker build -t johnsonra/joes-flow .` inside of the repository root directory.
+* To build the image: `docker build -t johnsonra/joes-flow .` inside of the repository root directory (use the `--no-cache` flag to do a fresh install from the top of the Dockerfile).
 * To push the image to DockerHub: `docker push johnsonra/joes-flow`.
 * To run the image: `docker run --user shiny -p 3838:3838 johnsonra/joes-flow`
 * To run the image in interactive mode: `docker run -ti -p 3838:3838 johnsonra/joes-flow bash`
