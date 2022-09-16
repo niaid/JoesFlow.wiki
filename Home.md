@@ -14,6 +14,7 @@ When running `devtools::check()`, a quick spellcheck is run on the package. If a
   * Use the `--no-cache` flag to do a fresh install from the top of the Dockerfile.
   * Version tag follows ':'.
 * To push the image to DockerHub: `docker push idssniaid/joes-flow:0.1.1`.
+  * When pushing to production, replace the `latest` tag with the current version.
 * To run the image: `docker run --user shiny -p 3838:3838 idssniaid/joes-flow`
 * To run the image in interactive mode: `docker run -ti -p 3838:3838 idssniaid/joes-flow bash`
 
