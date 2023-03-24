@@ -19,10 +19,15 @@ When running `devtools::check()`, a quick spellcheck is run on the package. If a
 * To run the image in interactive mode: `docker run -ti -p 3838:3838 idssniaid/joes-flow bash`
 
 * Production images are located at [idssniaid/joes-flow](https://hub.docker.com/repository/docker/idssniaid/joes-flow)
-* Development images are located at [johnsonra/joes-flow](https://hub.docker.com/repository/docker/johnsonra/joes-flow)
+* Development images are located at [idssniaid/joes-flow-dev](https://hub.docker.com/repository/docker/idssniaid/joes-flow-dev)
 
 The Shiny app is located at `/srv/shiny-server/JoesFlow`, and log files are at `/var/log/shiny-server`. (log files seem to disappear fairly quickly after being generated, so copying them into another directory might be helpful)
 
+### Testing
+
+* Run `devtools::test()` and `devtools::check()` on the local copy.
+* Build the Docker image
+* Run all tests again on the Docker image
 
 ### R package version management
 
